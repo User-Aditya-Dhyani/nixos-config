@@ -93,6 +93,7 @@
         tree
         git
         libreoffice-fresh
+        obsidian
         imv
         sioyek
         mpv
