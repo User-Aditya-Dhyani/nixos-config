@@ -75,7 +75,7 @@
         extraGroups = [
           "networkmanager"
           "wheel"
-          "docker"
+#          "docker"
         ];
         packages = with pkgs; [
           #        kdePackages.kate
@@ -83,17 +83,15 @@
         shell = pkgs.zsh;
       };
 
-      virtualisation.docker.enable = true;
+#     virtualisation.docker.enable = true;
       programs.zsh.enable = true;
       programs.firefox.enable = true;
 
       environment.systemPackages = with pkgs; [
         wget
         curl
-        tree
         git
         libreoffice-fresh
-        obsidian
         imv
         sioyek
         mpv
@@ -103,14 +101,12 @@
         bat
         eza
         fd
-        jq
+
         btop
-        htop
         powertop
-        s-tui
+#        s-tui
         parted
         p7zip
-        kdePackages.kate
         nixd
 
         nvd
@@ -120,7 +116,6 @@
         usbutils
         fwupd
         psmisc
-        tmux
       ];
 
       environment.sessionVariables = {
